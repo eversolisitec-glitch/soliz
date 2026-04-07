@@ -1,0 +1,16 @@
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\bin\Debug\net10.0-windows\dataguidview.exe
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\bin\Debug\net10.0-windows\dataguidview.deps.json
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\bin\Debug\net10.0-windows\dataguidview.runtimeconfig.json
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\bin\Debug\net10.0-windows\dataguidview.dll
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\bin\Debug\net10.0-windows\dataguidview.pdb
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\obj\Debug\net10.0-windows\dataguidview.Form1.resources
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\obj\Debug\net10.0-windows\dataguidview.csproj.GenerateResource.cache
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\obj\Debug\net10.0-windows\dataguidview.GeneratedMSBuildEditorConfig.editorconfig
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\obj\Debug\net10.0-windows\dataguidview.AssemblyInfoInputs.cache
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\obj\Debug\net10.0-windows\dataguidview.AssemblyInfo.cs
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\obj\Debug\net10.0-windows\dataguidview.csproj.CoreCompileInputs.cache
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\obj\Debug\net10.0-windows\dataguidview.dll
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\obj\Debug\net10.0-windows\refint\dataguidview.dll
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\obj\Debug\net10.0-windows\dataguidview.pdb
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\obj\Debug\net10.0-windows\dataguidview.genruntimeconfig.cache
+C:\EVER SOLIS\Proyectos visual\dataguidview\dataguidview\obj\Debug\net10.0-windows\ref\dataguidview.dll
